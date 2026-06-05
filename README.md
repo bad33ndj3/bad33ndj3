@@ -21,6 +21,7 @@
 
 ### 🚀 What I Love Building
 
+- **Featured Project:** [`bad33ndj3/beaner`](https://github.com/bad33ndj3/beaner)
 - **YNAB Addons & Budgeting Tools:** (`actual-budget-mortgage`, `ynabvault` and more!)
 - **Cooking Helpers:** Tools that bring the joy of cooking and tech together.
 - **Productivity Hacks:** Scripts, management apps, and workflows that save time.
@@ -36,14 +37,6 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
-
-### 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bad33ndj3&theme=radium&hide_border=true" alt="Casper's GitHub Streak" />
-</div>
-
-<br>
 
 <div align="center">
   <i>"Optimizing code, budgets, and family dinners."</i>
