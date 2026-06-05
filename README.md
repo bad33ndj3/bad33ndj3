@@ -40,7 +40,7 @@
 ### 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bad33ndj3&show_icons=true&theme=radium&hide_border=true&bg_color=0D1117" alt="Casper's GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bad33ndj3&theme=radium&hide_border=true" alt="Casper's GitHub Streak" />
 </div>
 
 <br>
