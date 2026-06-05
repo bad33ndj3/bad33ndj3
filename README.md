@@ -12,7 +12,7 @@
 
 ### 👨‍💻 About Me
 
-- 🐹 **Golang & Backend:** Building robust, fast, and scalable backend applications.
+- 🐹 **Golang & Architecture:** Crafting robust backend systems with a deep appreciation for clean, elegant domain-driven design in Go.
 - ⚙️ **DevOps Explorer:** Navigating the DevOps world with solid foundational experience in automating and managing infrastructure.
 - 💰 **Budgeting & YNAB:** Big fan of YNAB (You Need A Budget). I love building addons and projects around personal finance and budgeting!
 - 🍳 **Cooking Tools:** When I'm not cooking up dinner for the family, I'm probably building tools to make cooking and recipe management easier.
