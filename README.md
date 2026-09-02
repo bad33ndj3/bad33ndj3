@@ -13,6 +13,7 @@
 ### 👨‍💻 About me
 
 - 🐹 **Go & architecture:** I mostly work on backend systems in Go. I like clear domain boundaries and code that remains easy to understand when a system grows.
+- 🤖 **Agentic coding & LLMs:** I am interested in anything around LLMs, but especially in how coding agents can help us understand, build, and maintain software.
 - ⚙️ **DevOps:** I automate infrastructure and the work around running software. The goal is simple: fewer manual steps and fewer surprises.
 - 💰 **Budgeting & YNAB:** I use YNAB and build addons for personal finance and budgeting when the existing tools do not quite cover what I need.
 - 🍳 **Cooking:** I enjoy cooking for my family, so some of my projects help with recipes and the practical work around them.
@@ -25,7 +26,7 @@
 - **YNAB addons and budgeting tools:** Projects such as `actual-budget-mortgage` and `ynabvault`.
 - **Cooking helpers:** Tools for recipes and meal management.
 - **Productivity tools:** Scripts, small management apps, and workflows that save me time.
-- **MCP servers and integrations:** Experiments with AI context and window management, including `mcp-macos-window-manager`.
+- **Agentic coding and LLM tooling:** Experiments with agents, context, MCP servers, and integrations such as `mcp-macos-window-manager`.
 
 ### 🛠️ Tech Stack & Tools
 
