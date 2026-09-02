@@ -2,30 +2,30 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Hi%20there,%20I'm%20Casper!&fontSize=50&animation=fadeIn" width="100%" />
 </div>
 
-<h3 align="center">Software Developer | Golang Enthusiast | DevOps Explorer</h3>
+<h3 align="center">Software Developer | Go | DevOps</h3>
 
 <div align="center">
-  <p>Productivity Hacker • Budgeting Nerd • Master Home Chef • Proud parent of 2</p>
+  <p>I build software for work and for the problems I run into at home.</p>
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 About me
 
-- 🐹 **Golang & Architecture:** Crafting robust backend systems with a deep appreciation for clean, elegant domain-driven design in Go.
-- ⚙️ **DevOps Explorer:** Navigating the DevOps world with solid foundational experience in automating and managing infrastructure.
-- 💰 **Budgeting & YNAB:** Big fan of YNAB (You Need A Budget). I love building addons and projects around personal finance and budgeting!
-- 🍳 **Cooking Tools:** When I'm not cooking up dinner for the family, I'm probably building tools to make cooking and recipe management easier.
-- 🚀 **Productivity & Management:** Passionate about productivity hacking and building general management tools to optimize workflows and daily life.
-- 👨‍👧‍👦 **Dad Life:** Balancing the exciting world of tech with raising 2 amazing kids.
+- 🐹 **Go & architecture:** I mostly work on backend systems in Go. I like clear domain boundaries and code that remains easy to understand when a system grows.
+- ⚙️ **DevOps:** I automate infrastructure and the work around running software. The goal is simple: fewer manual steps and fewer surprises.
+- 💰 **Budgeting & YNAB:** I use YNAB and build addons for personal finance and budgeting when the existing tools do not quite cover what I need.
+- 🍳 **Cooking:** I enjoy cooking for my family, so some of my projects help with recipes and the practical work around them.
+- 🚀 **Productivity:** I build small tools and workflows to remove repetitive work from daily life.
+- 👨‍👧‍👦 **Outside software:** I am a parent of two, which is also where plenty of those practical problems come from.
 
-### 🚀 What I Love Building
+### 🚀 What I build
 
-- **Featured Project:** [`bad33ndj3/beaner`](https://github.com/bad33ndj3/beaner)
-- **YNAB Addons & Budgeting Tools:** (`actual-budget-mortgage`, `ynabvault` and more!)
-- **Cooking Helpers:** Tools that bring the joy of cooking and tech together.
-- **Productivity Hacks:** Scripts, management apps, and workflows that save time.
-- **MCP Servers & Integrations:** Experimenting with new AI contexts and window managers (`mcp-macos-window-manager`).
+- **Featured Projects:** [`bad33ndj3/beaner`](https://github.com/bad33ndj3/beaner) and [`bad33ndj3/GoLens-for-GitLab`](https://github.com/bad33ndj3/GoLens-for-GitLab)
+- **YNAB addons and budgeting tools:** Projects such as `actual-budget-mortgage` and `ynabvault`.
+- **Cooking helpers:** Tools for recipes and meal management.
+- **Productivity tools:** Scripts, small management apps, and workflows that save me time.
+- **MCP servers and integrations:** Experiments with AI context and window management, including `mcp-macos-window-manager`.
 
 ### 🛠️ Tech Stack & Tools
 
@@ -39,5 +39,5 @@
 </p>
 
 <div align="center">
-  <i>"Optimizing code, budgets, and family dinners."</i>
+  <i>Code, budgets, and family dinners. Usually there is something to improve.</i>
 </div>
